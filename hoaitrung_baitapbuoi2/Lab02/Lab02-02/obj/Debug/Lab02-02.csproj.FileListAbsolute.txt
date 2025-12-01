@@ -1,0 +1,10 @@
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02-02.csproj.AssemblyReference.cache
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02_02.Form1.resources
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02_02.Properties.Resources.resources
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02-02.csproj.GenerateResource.cache
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02-02.csproj.CoreCompileInputs.cache
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\bin\Debug\Lab02-02.exe.config
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\bin\Debug\Lab02-02.exe
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\bin\Debug\Lab02-02.pdb
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02-02.exe
+M:\hoaitrung_baitapbuoi2\Lab02\Lab02-02\obj\Debug\Lab02-02.pdb

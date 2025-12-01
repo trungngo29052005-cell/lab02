@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab02-01", "lab02-01\lab02-01.csproj", "{7FCA6EBE-19D7-4A59-920D-FA5F7599AF92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab02-02", "Lab02-02\Lab02-02.csproj", "{20F76004-BC70-4762-A063-213FC96A6BD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab02-03", "Lab02-03\Lab02-03.csproj", "{0076A5E3-1CAD-4A48-B81D-F16244C6AD97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FCA6EBE-19D7-4A59-920D-FA5F7599AF92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FCA6EBE-19D7-4A59-920D-FA5F7599AF92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FCA6EBE-19D7-4A59-920D-FA5F7599AF92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FCA6EBE-19D7-4A59-920D-FA5F7599AF92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20F76004-BC70-4762-A063-213FC96A6BD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20F76004-BC70-4762-A063-213FC96A6BD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20F76004-BC70-4762-A063-213FC96A6BD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20F76004-BC70-4762-A063-213FC96A6BD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0076A5E3-1CAD-4A48-B81D-F16244C6AD97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0076A5E3-1CAD-4A48-B81D-F16244C6AD97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0076A5E3-1CAD-4A48-B81D-F16244C6AD97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0076A5E3-1CAD-4A48-B81D-F16244C6AD97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4F70E2B-CABA-43CB-BA43-4677ACCBAF66}
+	EndGlobalSection
+EndGlobal
